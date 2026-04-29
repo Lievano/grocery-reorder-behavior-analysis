@@ -1,0 +1,29 @@
+# Local-only preparation docs
+docs/
+INTERVIEW*.md
+notes/
+drafts/
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local artifacts
+*.joblib
+*.pkl
+models/
+artifacts/
+
+# Optional exports
+reports/figures/*.png
+!reports/figures/.gitkeep
